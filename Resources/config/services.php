@@ -42,7 +42,7 @@ return static function (ContainerConfigurator $containerConfigurator): void {
         ->tag('import.strategy')
         ->args([service('database_connection')]);
 
-    $services->set('faros_import.strategy.update', \LePhare\Import\Strategy\UpdateStrategy::class)
+    $services->set('lephare_import.strategy.update', \LePhare\Import\Strategy\UpdateStrategy::class)
         ->tag('import.strategy')
         ->args([service('database_connection')]);
 
